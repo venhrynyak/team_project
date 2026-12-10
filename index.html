@@ -53,6 +53,52 @@
     </nav>
 
     <main class="container py-5">
+        <div id="servicesCarousel" class="carousel slide mb-5" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#servicesCarousel" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Слайд 1"></button>
+                <button type="button" data-bs-target="#servicesCarousel" data-bs-slide-to="1"
+                    aria-label="Слайд 2"></button>
+                <button type="button" data-bs-target="#servicesCarousel" data-bs-slide-to="2"
+                    aria-label="Слайд 3"></button>
+            </div>
+            <div class="carousel-inner rounded">
+                <div class="carousel-item active">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=1600&amp;q=80"
+                        class="d-block w-100" alt="Гірський пейзаж на світанку">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2>Відкривайте нові можливості</h2>
+                        <p>Знайдіть послугу, яка підходить саме вам.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=1600&amp;q=80"
+                        class="d-block w-100" alt="Озеро серед гір">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2>Якість у кожній деталі</h2>
+                        <p>Ми допомагаємо втілювати ваші ідеї.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=1600&amp;q=80"
+                        class="d-block w-100" alt="Гірське озеро та ліс">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2>Почніть уже сьогодні</h2>
+                        <p>Перегляньте наші послуги нижче.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#servicesCarousel"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Попередній</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#servicesCarousel"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Наступний</span>
+            </button>
+        </div>
         <h1 class="mb-4 text-center">Наші послуги</h1>
         <div class="row g-4">
             <div class="col-12 col-md-6 col-lg-4">
