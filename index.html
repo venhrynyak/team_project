@@ -161,26 +161,28 @@
     <section id="contact" class="py-5 bg-white" aria-labelledby="contactHeading">
         <div class="container">
             <div class="row justify-content-center">
-                <div class="col-lg-8">
+                <div class="col-xl-10">
                     <h2 id="contactHeading" class="text-center mb-3">Зв’яжіться з нами</h2>
                     <p class="text-center text-body-secondary mb-4">
                         Залиште свої контактні дані та повідомлення.
                     </p>
-                    <form>
-                        <div class="mb-3">
+                    <form class="row g-3 align-items-end">
+                        <div class="col-md-3">
                             <label for="contactName" class="form-label">Ваше ім’я</label>
                             <input type="text" class="form-control" id="contactName" name="Ім’я" required>
                         </div>
-                        <div class="mb-3">
+                        <div class="col-md-3">
                             <label for="contactEmail" class="form-label">Ваша пошта</label>
                             <input type="email" class="form-control" id="contactEmail" name="Email" required>
                         </div>
-                        <div class="mb-3">
+                        <div class="col-md-4">
                             <label for="contactMessage" class="form-label">Повідомлення</label>
-                            <textarea class="form-control" id="contactMessage" name="Повідомлення" rows="5"
+                            <textarea class="form-control" id="contactMessage" name="Повідомлення" rows="1"
                                 required></textarea>
                         </div>
-                        <button type="button" class="btn btn-primary">Надіслати</button>
+                        <div class="col-md-2">
+                            <button type="button" class="btn btn-primary w-100">Надіслати</button>
+                        </div>
                     </form>
                 </div>
             </div>
